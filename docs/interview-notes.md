@@ -48,3 +48,17 @@
 - **Why this design:** Keeps heavy OCR text post-processing off the UI isolate, avoids background/SMS permissions, and handles camera permission denial gracefully with gallery fallback.
 - **Trade-off:** Bundling ML Kit text recognition and `mobile_scanner` increases APK size compared to a pure-text app.
 - **How it's tested:** `test/features/input/domain/input_usecases_test.dart` (mocktail) and `test/features/input/presentation/input_flow_widget_test.dart`.
+
+## Phase 4: Supabase Backend (`supabase/`)
+
+### `supabase/functions/_shared/ssrf.ts` & `reputation-lookup`
+- **What it does:** Normalizes URLs (stripping query/fragment), checks mirrored `threat_indicators` + optional RDAP age/Safe Browsing, and follows redirects server-side with DNS-validated SSRF blocking.
+- **Why this design:** Keeps suspicious network traffic off the user's phone while defending the Edge Function against SSRF into private networks or cloud metadata (`169.254.169.254`).
+- **Trade-off:** HTTP-only redirect following cannot follow JS-based redirects (`meta refresh` / `window.location`), which is an intentional security boundary.
+- **How it's tested:** `supabase/functions/_shared/ssrf_test.ts` (table of blocked IPv4/IPv6/hostnames, DNS rebinding simulation, redirect-hop cap).
+
+### `supabase/functions/explain` & `explain_validator.ts`
+- **What it does:** Re-scans `messageExcerpt` for unredacted PII (`422`), checks per-user/global `bump_usage` limits, checks 7-day `explanation_cache` by canonical evidence hash, calls Gemini with strict JSON schema, and validates output against `signalId` allowlist and `"safe"`/`"सुरक्षित"` claims.
+- **Why this design:** Enforces defense-in-depth so prompt injection in a scanned message can never hijack the verdict, leak PII, or trick the UI into displaying "safe".
+- **Trade-off:** Any validation failure falls back to `{ source: "template", explanation: null }` so the user always sees a deterministic localized explanation.
+- **How it's tested:** `redaction_test.ts`, `explain_validator_test.ts`, and `rate_limit_test.ts`.

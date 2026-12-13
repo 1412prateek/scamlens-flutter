@@ -88,3 +88,4 @@ supabase secrets set `
    ```
 2. **Run smoke tests** against your deployed functions using `scripts/smoke.sh` (pass an anon JWT and `INGEST_TOKEN` via environment variables).
 3. **Feed ingestion (GitHub Actions):** Add `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` (or function URL + `INGEST_TOKEN`) to **GitHub Repo → Settings → Secrets and variables → Actions** if you want `.github/workflows/feeds.yml` to run on schedule.
+
