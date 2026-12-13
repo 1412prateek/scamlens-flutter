@@ -1,0 +1,40 @@
+{
+  "@@locale": "en",
+  "appTitle": "ScamLens",
+  "@appTitle": {
+    "description": "Application title"
+  },
+  "homeTitle": "ScamLens",
+  "@homeTitle": {
+    "description": "Home screen app bar title"
+  },
+  "homeHeadline": "Check a suspicious message, link, screenshot, or QR code",
+  "@homeHeadline": {
+    "description": "Main headline on the Home screen"
+  },
+  "homeSubtitle": "On-device checks work offline. Nothing is marked \"safe\" — we explain warning signs clearly.",
+  "@homeSubtitle": {
+    "description": "Subheadline explaining ScamLens principles"
+  },
+  "verdictConfirmedThreat": "Known threat",
+  "@verdictConfirmedThreat": {
+    "description": "Verdict label when matched against a threat feed"
+  },
+  "verdictHighRisk": "High risk",
+  "@verdictHighRisk": {
+    "description": "Verdict label for score >= 45"
+  },
+  "verdictSuspicious": "Suspicious",
+  "@verdictSuspicious": {
+    "description": "Verdict label for score 20..44"
+  },
+  "verdictLowSignals": "No known threats found",
+  "@verdictLowSignals": {
+    "description": "Verdict label when score < 20"
+  },
+  "verdictUnknown": "Couldn't tell",
+  "@verdictUnknown": {
+    "description": "Verdict label when content is unanalyzable"
+  }
+}
+

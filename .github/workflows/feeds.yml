@@ -1,0 +1,12 @@
+name: Ingest threat feeds
+on:
+  schedule: [{ cron: "0 */6 * * *" }]
+  workflow_dispatch:
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger ingest-feeds function
+        run: |
+          curl -sS -X POST "${{ secrets.SUPABASE_URL }}/functions/v1/ingest-feeds" \
+            -H "Authorization: Bearer ${{ secrets.INGEST_TOKEN }}" -H "Content-Type: application/json" -d '{}'

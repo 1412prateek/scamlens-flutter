@@ -1,0 +1,128 @@
+[
+  {
+    "brand": "SBI",
+    "keywords": ["sbi", "onlinesbi", "yono"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "HDFC",
+    "keywords": ["hdfc", "hdfcbank"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "ICICI",
+    "keywords": ["icici", "icicibank", "imobile"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "Axis",
+    "keywords": ["axisbank", "axis"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "Kotak",
+    "keywords": ["kotak", "kotakbank"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "PNB",
+    "keywords": ["pnb", "punjabnationalbank"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "Paytm",
+    "keywords": ["paytm"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "PhonePe",
+    "keywords": ["phonepe"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "Google Pay",
+    "keywords": ["gpay", "googlepay"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "NPCI / UPI",
+    "keywords": ["npci", "bhim", "upi"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "Amazon",
+    "keywords": ["amazon", "amzn"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "Flipkart",
+    "keywords": ["flipkart"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "India Post",
+    "keywords": ["indiapost", "india-post", "postoffice"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "Delhivery",
+    "keywords": ["delhivery"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "Blue Dart",
+    "keywords": ["bluedart", "blue-dart"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "DTDC",
+    "keywords": ["dtdc"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "IRCTC",
+    "keywords": ["irctc"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "EPFO",
+    "keywords": ["epfo", "epfindia"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "Income Tax",
+    "keywords": ["incometax", "efiling"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "UIDAI / Aadhaar",
+    "keywords": ["uidai", "aadhaar", "aadhar"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "Jio",
+    "keywords": ["jio", "myjio"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "Airtel",
+    "keywords": ["airtel"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "Vi",
+    "keywords": ["myvi", "vodafone", "vodafoneidea"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "Meesho",
+    "keywords": ["meesho"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  },
+  {
+    "brand": "Myntra",
+    "keywords": ["myntra"],
+    "officialDomains": ["TODO_HUMAN_VERIFY"]
+  }
+]
+

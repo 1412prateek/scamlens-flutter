@@ -1,0 +1,13 @@
+{
+  "@@locale": "hi",
+  "appTitle": "ScamLens",
+  "homeTitle": "ScamLens",
+  "homeHeadline": "संदिग्ध संदेश, लिंक, स्क्रीनशॉट या QR कोड की जांच करें",
+  "homeSubtitle": "डिवाइस पर जांच ऑफलाइन काम करती है। कुछ भी \"सुरक्षित\" नहीं माना जाता — हम चेतावनी के संकेत स्पष्ट रूप से बताते हैं।",
+  "verdictConfirmedThreat": "ज्ञात खतरा",
+  "verdictHighRisk": "उच्च जोखिम",
+  "verdictSuspicious": "संदिग्ध",
+  "verdictLowSignals": "कोई ज्ञात खतरा नहीं मिला",
+  "verdictUnknown": "पता नहीं चल सका"
+}
+

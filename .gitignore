@@ -1,0 +1,22 @@
+# Flutter/Dart
+.dart_tool/
+build/
+coverage/
+.flutter-plugins*
+.packages
+# Secrets (never commit)
+.env
+.env.*
+env.json
+*.jks
+*.keystore
+key.properties
+android/key.properties
+google-services.json
+supabase/.env
+supabase/.temp/
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store

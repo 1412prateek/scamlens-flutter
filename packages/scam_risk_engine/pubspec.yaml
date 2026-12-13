@@ -1,0 +1,16 @@
+name: scam_risk_engine
+description: Deterministic pure-Dart scam risk scoring engine for ScamLens.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  collection: ^1.19.1
+  meta: ^1.16.0
+
+dev_dependencies:
+  test: ^1.25.0
+  very_good_analysis: ^7.0.0
+

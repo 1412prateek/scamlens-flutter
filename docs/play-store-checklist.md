@@ -1,0 +1,13 @@
+# Play Store checklist
+- [ ] Developer account verified; closed testing track created; 12+ testers opted in continuously 14 days (confirm current rule in Play Console help).
+- [ ] App category: Tools or Communication (not "Antivirus" claims). Description avoids "100% protection", "virus removal", "guaranteed".
+- [ ] Permissions: INTERNET, CAMERA only. No SMS/contacts/call log/accessibility/notification-listener.
+- [ ] Data safety form matches reality: scan content is processed (redacted) when AI is enabled; not stored on servers; analytics/crash data declared; deletion described.
+- [ ] Privacy policy URL live (what is processed, Gemini use, retention, deletion, contact).
+- [ ] Target audience 13+ (or 18+) — confirm; not a children's app.
+- [ ] Country availability: India (until Gemini/legal terms reviewed for other regions).
+- [ ] Signed AAB, Play App Signing on, obfuscation on, versionCode increments, target API meets current Play requirement.
+- [ ] Store listing: en + hi, 4–8 screenshots, feature graphic, short demo video link.
+- [ ] In-app: limitations screen, "not a guarantee" copy, report link, support email.
+- [ ] Pre-launch report reviewed (crashes, accessibility warnings).
+- [ ] After production: staged rollout 10% → 50% → 100%, monitor Crashlytics.

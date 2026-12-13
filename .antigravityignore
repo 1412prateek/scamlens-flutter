@@ -1,0 +1,17 @@
+build/
+.dart_tool/
+.gradle/
+android/.gradle/
+android/app/build/
+*.g.dart
+*.freezed.dart
+coverage/
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
+supabase/.temp/
+node_modules/
