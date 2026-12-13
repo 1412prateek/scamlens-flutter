@@ -20,3 +20,4 @@ supabase/.temp/
 .vscode/
 *.iml
 .DS_Store
+**/.kotlin/
