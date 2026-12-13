@@ -35,6 +35,78 @@
   "verdictUnknown": "Couldn't tell",
   "@verdictUnknown": {
     "description": "Verdict label when content is unanalyzable"
+  },
+  "actionPaste": "Paste message or link",
+  "@actionPaste": {
+    "description": "Button to read clipboard text"
+  },
+  "actionScanScreenshot": "Scan screenshot",
+  "@actionScanScreenshot": {
+    "description": "Button to pick a screenshot for OCR"
+  },
+  "actionScanQr": "Scan QR code",
+  "@actionScanQr": {
+    "description": "Button to open the live QR scanner"
+  },
+  "qrScannerTitle": "Scan QR code",
+  "@qrScannerTitle": {
+    "description": "Title of QR scanner screen"
+  },
+  "qrTorchTooltip": "Toggle flashlight",
+  "@qrTorchTooltip": {
+    "description": "Tooltip for QR torch toggle"
+  },
+  "qrGalleryTooltip": "Pick QR from gallery",
+  "@qrGalleryTooltip": {
+    "description": "Tooltip/button for decoding QR from gallery"
+  },
+  "qrRationale": "Camera is used only to read QR codes. ScamLens never opens scanned links automatically.",
+  "@qrRationale": {
+    "description": "Camera permission rationale on QR scanner"
+  },
+  "qrPermissionDenied": "Camera permission was denied. You can still pick a QR screenshot from your gallery.",
+  "@qrPermissionDenied": {
+    "description": "Message when camera permission is denied"
+  },
+  "qrCameraError": "Unable to start camera. Try picking a QR image from your gallery.",
+  "@qrCameraError": {
+    "description": "Fallback message on camera error"
+  },
+  "inputDebugTitle": "Extracted input (Phase 3)",
+  "@inputDebugTitle": {
+    "description": "Temporary Phase 3 debug screen title"
+  },
+  "inputDebugType": "Type",
+  "@inputDebugType": {
+    "description": "Label for ScanInputType"
+  },
+  "inputDebugSource": "Source",
+  "@inputDebugSource": {
+    "description": "Label for ScanInput source"
+  },
+  "inputTruncatedNotice": "Input was trimmed to 5,000 characters.",
+  "@inputTruncatedNotice": {
+    "description": "Notice when pasted text exceeds 5000 chars"
+  },
+  "inputDoneButton": "Back to Home",
+  "@inputDoneButton": {
+    "description": "Button to return from debug screen"
+  },
+  "errorClipboardEmpty": "Clipboard is empty. Copy a suspicious message or link first.",
+  "@errorClipboardEmpty": {
+    "description": "Error when clipboard has no text"
+  },
+  "errorOcrNoText": "No readable text found in this image.",
+  "@errorOcrNoText": {
+    "description": "Error when ML Kit finds no text"
+  },
+  "errorQrNotFound": "No QR code found in this image.",
+  "@errorQrNotFound": {
+    "description": "Error when gallery image has no QR"
+  },
+  "errorInputGeneric": "Could not read this input. Please try again.",
+  "@errorInputGeneric": {
+    "description": "Generic input error"
   }
 }
 

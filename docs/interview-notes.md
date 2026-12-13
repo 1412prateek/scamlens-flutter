@@ -34,3 +34,17 @@
 - **Why this design:** One class per rule with explicit false-positive doc comments keeps rules testable, auditable, and easy to explain in interviews.
 - **Trade-off:** Regex/keyword rules need periodic corpus tuning (e.g. excluding "do not share" OTP warnings in `C04`) compared to ML, but provide 100% deterministic explainability.
 - **How it's tested:** Table-driven unit tests per rule (`test/rules/*_test.dart`), 64-sample corpus (`test/corpus/corpus_test.dart`), and a 1,000-message latency benchmark (`test/benchmark_test.dart`).
+
+## Phase 3: Input Channels (`features/input`)
+
+### `ShareIntakePlugin.kt` & `ShareIntakeChannel`
+- **What it does:** Captures Android `ACTION_SEND` / `ACTION_SEND_MULTIPLE` intents (cold-start via `MethodChannel` and warm-start via `EventChannel`), copies `content://` image URIs into `cacheDir/share_intake`, and maps payloads to `ScanInput`.
+- **Why this design:** Avoids unmaintained share-intent plugins and broad storage permissions; `ContentResolver` grants temporary read access to the shared URI, which we copy and delete right after OCR.
+- **Trade-off:** Platform-specific Kotlin code that must be manually tested on a real Android device, though the Dart wrapper is unit-tested with mock channels.
+- **How it's tested:** `test/features/input/data/share_intake_channel_test.dart` (mock `BinaryMessenger`) + `docs/manual-test-inputs.md` on device.
+
+### `OcrDatasource`, `ClipboardDatasource` & `QrScannerScreen`
+- **What it does:** Runs on-device ML Kit OCR (Latin + Devanagari) with `Isolate.run` line deduplication, reads clipboard only on explicit tap (5,000-char cap), and scans live/gallery QR codes via `mobile_scanner`.
+- **Why this design:** Keeps heavy OCR text post-processing off the UI isolate, avoids background/SMS permissions, and handles camera permission denial gracefully with gallery fallback.
+- **Trade-off:** Bundling ML Kit text recognition and `mobile_scanner` increases APK size compared to a pure-text app.
+- **How it's tested:** `test/features/input/domain/input_usecases_test.dart` (mocktail) and `test/features/input/presentation/input_flow_widget_test.dart`.

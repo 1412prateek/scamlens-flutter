@@ -151,6 +151,114 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Couldn\'t tell'**
   String get verdictUnknown;
+
+  /// Button to read clipboard text
+  ///
+  /// In en, this message translates to:
+  /// **'Paste message or link'**
+  String get actionPaste;
+
+  /// Button to pick a screenshot for OCR
+  ///
+  /// In en, this message translates to:
+  /// **'Scan screenshot'**
+  String get actionScanScreenshot;
+
+  /// Button to open the live QR scanner
+  ///
+  /// In en, this message translates to:
+  /// **'Scan QR code'**
+  String get actionScanQr;
+
+  /// Title of QR scanner screen
+  ///
+  /// In en, this message translates to:
+  /// **'Scan QR code'**
+  String get qrScannerTitle;
+
+  /// Tooltip for QR torch toggle
+  ///
+  /// In en, this message translates to:
+  /// **'Toggle flashlight'**
+  String get qrTorchTooltip;
+
+  /// Tooltip/button for decoding QR from gallery
+  ///
+  /// In en, this message translates to:
+  /// **'Pick QR from gallery'**
+  String get qrGalleryTooltip;
+
+  /// Camera permission rationale on QR scanner
+  ///
+  /// In en, this message translates to:
+  /// **'Camera is used only to read QR codes. ScamLens never opens scanned links automatically.'**
+  String get qrRationale;
+
+  /// Message when camera permission is denied
+  ///
+  /// In en, this message translates to:
+  /// **'Camera permission was denied. You can still pick a QR screenshot from your gallery.'**
+  String get qrPermissionDenied;
+
+  /// Fallback message on camera error
+  ///
+  /// In en, this message translates to:
+  /// **'Unable to start camera. Try picking a QR image from your gallery.'**
+  String get qrCameraError;
+
+  /// Temporary Phase 3 debug screen title
+  ///
+  /// In en, this message translates to:
+  /// **'Extracted input (Phase 3)'**
+  String get inputDebugTitle;
+
+  /// Label for ScanInputType
+  ///
+  /// In en, this message translates to:
+  /// **'Type'**
+  String get inputDebugType;
+
+  /// Label for ScanInput source
+  ///
+  /// In en, this message translates to:
+  /// **'Source'**
+  String get inputDebugSource;
+
+  /// Notice when pasted text exceeds 5000 chars
+  ///
+  /// In en, this message translates to:
+  /// **'Input was trimmed to 5,000 characters.'**
+  String get inputTruncatedNotice;
+
+  /// Button to return from debug screen
+  ///
+  /// In en, this message translates to:
+  /// **'Back to Home'**
+  String get inputDoneButton;
+
+  /// Error when clipboard has no text
+  ///
+  /// In en, this message translates to:
+  /// **'Clipboard is empty. Copy a suspicious message or link first.'**
+  String get errorClipboardEmpty;
+
+  /// Error when ML Kit finds no text
+  ///
+  /// In en, this message translates to:
+  /// **'No readable text found in this image.'**
+  String get errorOcrNoText;
+
+  /// Error when gallery image has no QR
+  ///
+  /// In en, this message translates to:
+  /// **'No QR code found in this image.'**
+  String get errorQrNotFound;
+
+  /// Generic input error
+  ///
+  /// In en, this message translates to:
+  /// **'Could not read this input. Please try again.'**
+  String get errorInputGeneric;
 }
 
 class _AppLocalizationsDelegate

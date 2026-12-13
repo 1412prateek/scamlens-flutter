@@ -8,6 +8,24 @@
   "verdictHighRisk": "उच्च जोखिम",
   "verdictSuspicious": "संदिग्ध",
   "verdictLowSignals": "कोई ज्ञात खतरा नहीं मिला",
-  "verdictUnknown": "पता नहीं चल सका"
+  "verdictUnknown": "पता नहीं चल सका",
+  "actionPaste": "संदेश या लिंक पेस्ट करें",
+  "actionScanScreenshot": "स्क्रीनशॉट स्कैन करें",
+  "actionScanQr": "QR कोड स्कैन करें",
+  "qrScannerTitle": "QR कोड स्कैन करें",
+  "qrTorchTooltip": "फ्लैशलाइट चालू/बंद करें",
+  "qrGalleryTooltip": "गैलरी से QR चुनें",
+  "qrRationale": "कैमरा केवल QR कोड पढ़ने के लिए उपयोग होता है। ScamLens कभी भी लिंक अपने आप नहीं खोलता।",
+  "qrPermissionDenied": "कैमरा अनुमति नहीं मिली। आप अभी भी गैलरी से QR छवि चुन सकते हैं।",
+  "qrCameraError": "कैमरा शुरू नहीं हो सका। गैलरी से QR छवि चुनने का प्रयास करें।",
+  "inputDebugTitle": "निकाला गया इनपुट (चरण 3)",
+  "inputDebugType": "प्रकार",
+  "inputDebugSource": "स्रोत",
+  "inputTruncatedNotice": "संदेश को 5,000 अक्षरों तक सीमित किया गया है।",
+  "inputDoneButton": "होम पर वापस जाएं",
+  "errorClipboardEmpty": "क्लिपबोर्ड खाली है। पहले कोई संदिग्ध संदेश या लिंक कॉपी करें।",
+  "errorOcrNoText": "इस छवि में कोई पढ़ने योग्य टेक्स्ट नहीं मिला।",
+  "errorQrNotFound": "इस छवि में कोई QR कोड नहीं मिला।",
+  "errorInputGeneric": "यह इनपुट पढ़ा नहीं जा सका। कृपया पुनः प्रयास करें।"
 }
 

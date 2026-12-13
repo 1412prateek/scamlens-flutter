@@ -36,4 +36,63 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get verdictUnknown => 'Couldn\'t tell';
+
+  @override
+  String get actionPaste => 'Paste message or link';
+
+  @override
+  String get actionScanScreenshot => 'Scan screenshot';
+
+  @override
+  String get actionScanQr => 'Scan QR code';
+
+  @override
+  String get qrScannerTitle => 'Scan QR code';
+
+  @override
+  String get qrTorchTooltip => 'Toggle flashlight';
+
+  @override
+  String get qrGalleryTooltip => 'Pick QR from gallery';
+
+  @override
+  String get qrRationale =>
+      'Camera is used only to read QR codes. ScamLens never opens scanned links automatically.';
+
+  @override
+  String get qrPermissionDenied =>
+      'Camera permission was denied. You can still pick a QR screenshot from your gallery.';
+
+  @override
+  String get qrCameraError =>
+      'Unable to start camera. Try picking a QR image from your gallery.';
+
+  @override
+  String get inputDebugTitle => 'Extracted input (Phase 3)';
+
+  @override
+  String get inputDebugType => 'Type';
+
+  @override
+  String get inputDebugSource => 'Source';
+
+  @override
+  String get inputTruncatedNotice => 'Input was trimmed to 5,000 characters.';
+
+  @override
+  String get inputDoneButton => 'Back to Home';
+
+  @override
+  String get errorClipboardEmpty =>
+      'Clipboard is empty. Copy a suspicious message or link first.';
+
+  @override
+  String get errorOcrNoText => 'No readable text found in this image.';
+
+  @override
+  String get errorQrNotFound => 'No QR code found in this image.';
+
+  @override
+  String get errorInputGeneric =>
+      'Could not read this input. Please try again.';
 }
