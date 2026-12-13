@@ -92,10 +92,21 @@ class HomeScreen extends ConsumerWidget {
                 width: double.infinity,
                 height: 52,
                 child: OutlinedButton.icon(
-                  onPressed:
-                      isLoading
-                          ? null
-                          : () => context.push(AppRoutes.qrScanner),
+                  onPressed: isLoading
+                      ? null
+                      : () async {
+                          final result = await context.push<String>(
+                            AppRoutes.qrScanner,
+                          );
+                          if (result == null || !context.mounted) return;
+                          final notifier =
+                              ref.read(inputViewModelProvider.notifier);
+                          if (result == '__gallery__') {
+                            await notifier.pickQrFromGallery();
+                          } else {
+                            await notifier.acceptQrPayload(result);
+                          }
+                        },
                   icon: const Icon(Icons.qr_code_scanner_rounded),
                   label: Text(l10n.actionScanQr),
                 ),

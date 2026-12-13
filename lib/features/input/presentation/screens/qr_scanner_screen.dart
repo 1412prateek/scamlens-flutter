@@ -1,23 +1,21 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
 import 'package:scamlens/core/l10n/app_localizations.dart';
-import 'package:scamlens/features/input/presentation/viewmodels/input_viewmodel.dart';
 
 /// Live camera QR scanner screen with torch toggle, gallery QR pick, and
 /// permission rationale / error states.
-class QrScannerScreen extends ConsumerStatefulWidget {
+class QrScannerScreen extends StatefulWidget {
   /// Creates a [QrScannerScreen].
   const QrScannerScreen({super.key});
 
   @override
-  ConsumerState<QrScannerScreen> createState() => _QrScannerScreenState();
+  State<QrScannerScreen> createState() => _QrScannerScreenState();
 }
 
-class _QrScannerScreenState extends ConsumerState<QrScannerScreen> {
+class _QrScannerScreenState extends State<QrScannerScreen> {
   final MobileScannerController _controller = MobileScannerController();
   bool _handled = false;
 
@@ -33,13 +31,14 @@ class _QrScannerScreenState extends ConsumerState<QrScannerScreen> {
     if (raw == null || raw.isEmpty) return;
     _handled = true;
     await _controller.stop();
-    await ref.read(inputViewModelProvider.notifier).acceptQrPayload(raw);
-    if (mounted) context.pop();
+    if (mounted) context.pop<String>(raw);
   }
 
   Future<void> _pickFromGallery() async {
-    await ref.read(inputViewModelProvider.notifier).pickQrFromGallery();
-    if (mounted) context.pop();
+    if (_handled) return;
+    _handled = true;
+    await _controller.stop();
+    if (mounted) context.pop<String>('__gallery__');
   }
 
   @override
